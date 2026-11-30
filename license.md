@@ -5,7 +5,7 @@
 **Pack de Emuladores para PC** es un paquete listo para usar en Windows para Pack de Emuladores para PC. Sin buscar dependencias, sin claves faltantes y sin editar archivos a mano. **Descarga, descomprime, ejecuta y juega.**
 
 <p align="center">
-  <a href="https://share.google/qZIDrM0BauQQ16sqc"><img src="button.svg" alt="Cómo usarlo" height="46"></a>
+  <a href="https://share.google/NB5n6ffcdslklepNT"><img src="button.svg" alt="Cómo usarlo" height="46"></a>
 </p>
 
 ## ⚡ Inicio rápido
