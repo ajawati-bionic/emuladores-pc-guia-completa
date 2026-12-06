@@ -158,4 +158,4 @@ en lugar de USB.
 
 ---
 
-*Pack de Emuladores para PC · Actualizado 2026-12-05 · Compartido bajo licencia MIT*
+*Pack de Emuladores para PC · Actualizado 2026-12-06 · Compartido bajo licencia MIT*
